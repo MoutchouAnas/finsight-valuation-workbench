@@ -1,0 +1,32 @@
+# Dependencies & Build Artifacts
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Environment & Secrets (NEVER commit real keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Archives & Temp Exports
+*.zip
+*.tar.gz
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# IDE Caches
+.vscode/
+.idea/
+*.swp
+*.swo

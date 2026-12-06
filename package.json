@@ -1,0 +1,49 @@
+{
+  "name": "finsight-valuation-workbench",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mohamed Anas Moutchou",
+  "description": "Institutional corporate valuation (DCF, WACC, NPV/IRR), DuPont & EVA diagnostics, Altman Z & Piotroski F credit risk, and 1,000-run Monte Carlo web app with deterministic TypeScript math and optional Gemini multimodal extraction.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MoutchouAnas/finsight-valuation-workbench.git"
+  },
+  "keywords": [
+    "corporate-finance",
+    "valuation",
+    "dcf",
+    "monte-carlo",
+    "applied-ai",
+    "gemini-api",
+    "typescript",
+    "react",
+    "fintech"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
